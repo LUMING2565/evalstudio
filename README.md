@@ -4,8 +4,8 @@
 
 EvalStudio 将 Benchmark 版本管理、模型批量评测、人工复核、Bad Case 分析和报告汇总放在同一条工作流。项目面向模型评测及数据运营作品集，结果和图表均由实际运行或持久化记录计算。
 
-**在线 Demo：尚未部署（部署后在此填写 HTTPS 链接）**  
-**GitHub：尚未发布（建议仓库名 `evalstudio`）**
+**在线 Demo：[打开 EvalStudio](https://luming2565-evalstudio.streamlit.app/)**  
+**GitHub：[LUMING2565/evalstudio](https://github.com/LUMING2565/evalstudio)**
 
 > 所有内置样本、模型回答和评分均为人工构造或 Mock 模拟，仅用于演示产品流程，不能用于宣称真实模型性能。Mock 可利用参考答案生成模拟结果。
 
